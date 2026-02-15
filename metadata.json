@@ -1,0 +1,7 @@
+{
+  "name": "Voice-to-Code Thesis Analyzer",
+  "description": "A full-stack analysis and interactive simulation of the Voice-to-Code AI Assistant thesis, featuring voice simulation, architecture breakdown, and performance metrics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
